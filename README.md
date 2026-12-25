@@ -91,7 +91,7 @@ The flake exposes `nixosModules.default` (alias `nixosModules.nixluks`),
 
 ```nix
 {
-  inputs.nixluks.url = "github:corbet-nix/nixluks-corbet-ch";
+  inputs.nixluks.url = "github:corbet-nix/nixluks";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
   outputs = { self, nixpkgs, nixluks, ... }: {
